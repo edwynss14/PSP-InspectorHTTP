@@ -26,6 +26,7 @@ Process finished with exit code 0
 ![PaginaHTML](img/Pagina_HTML.png)
 
 **Error 404, no existente**
+
 ![No_Existe](img/No_Existe.png)
 
 **Servidor con un mayor tiempo de espera**
