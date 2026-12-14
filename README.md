@@ -36,3 +36,8 @@ El servidor tarda más de lo esperado
 ```
 ![Servidor_Delay](img/Delay.png)
 
+## Declaración uso de IA
+
+- Herramienta: **Gemini**
+- Problema: Petición, error pointException
+- Solución: Meter dentro del try-catch la petición
